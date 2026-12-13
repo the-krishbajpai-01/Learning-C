@@ -1,1 +1,1 @@
-int * p ....Pointer p to integer data type
+int * p ...P points towards integer data type
