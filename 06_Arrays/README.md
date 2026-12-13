@@ -25,7 +25,7 @@ My learning journey with arrays in C.
 An array is a collection of **elements of the same data type** stored in **continuous memory locations**, accessed using an **index**.
 
 ```
-int a[5] = {10, 20, 30, 40, 50};
+int a[5] = [10, 20, 30, 40, 50];
 
 index :    0    1    2    3    4
 value :   10   20   30   40   50
